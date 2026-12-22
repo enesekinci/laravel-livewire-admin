@@ -46,6 +46,7 @@ php artisan vendor:publish --tag=livewire-admin-config
 Then in `resources/css/app.css`:
 
 ```css
+@import '../../vendor/enesekinci/laravel-livewire-admin-ui/resources/css/theme.css';
 @import './admin-package-sources.css';
 @theme {
     --color-brand: #0b5cab; /* your brand */

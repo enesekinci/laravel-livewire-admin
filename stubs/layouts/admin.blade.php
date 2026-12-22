@@ -42,19 +42,17 @@
     />
 
     <div class="flex min-w-0 flex-1 flex-col">
-        <header class="sticky top-0 z-30 border-b border-slate-200/80 bg-white/85 backdrop-blur-md">
+        <header class="sticky top-0 z-30 border-b border-slate-200 bg-white">
             <div class="flex items-center justify-between gap-4 px-4 py-3.5 lg:px-8">
                 <div class="flex items-center gap-3">
-                    <button type="button" class="rounded-xl border border-slate-200 bg-white p-2 text-slate-600 shadow-sm hover:bg-slate-50 lg:hidden" @click="open = true" aria-label="Menü">
+                    <button type="button" class="rounded-lg p-2 text-slate-600 hover:bg-slate-100 lg:hidden" @click="open = true" aria-label="Menü">
                         <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
                     </button>
                     <div>
-                        <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400">Panel</p>
-                        <h1 class="text-lg font-semibold tracking-tight text-slate-900">{{ $heading ?? $title ?? 'Panel' }}</h1>
+                        <h1 class="text-base font-semibold text-slate-900">{{ $heading ?? $title ?? 'Panel' }}</h1>
                     </div>
                 </div>
             </div>
-            <div class="h-0.5 w-full bg-gradient-to-r from-[var(--color-brand)] via-emerald-400/70 to-transparent"></div>
         </header>
 
         <main class="relative flex-1 p-4 lg:p-8">
